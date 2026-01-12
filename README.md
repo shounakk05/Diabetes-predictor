@@ -106,7 +106,6 @@ Submit health metrics to receive a prediction.
 * Inspired by the machine learning tutorials from **Siddhardhan**.
 * Dataset sourced from the Pima Indians Diabetes Database.
 
-```
 
 
 
